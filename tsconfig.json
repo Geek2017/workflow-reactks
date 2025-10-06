@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["vite/client", "jest", "@testing-library/jest-dom"]
+  },
+  "include": ["./**/*"],
+  "exclude": ["node_modules"]
+}
