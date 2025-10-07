@@ -1,7 +1,10 @@
+import tailwindcss from 'tailwindcss';
+import autoprefixer from 'autoprefixer';
+
 export default {
-  plugins: {
-    // Use the variant-local Tailwind config so custom utilities (bg-background, border-border) exist
-    tailwindcss: { config: './tailwind.config.ts' },
-    autoprefixer: {},
-  },
-}
+  plugins: [
+    // Point to the CommonJS Tailwind config to avoid TS/ESM loader issues
+    tailwindcss({ config: './tailwind.config.cjs' }),
+    autoprefixer(),
+  ],
+};

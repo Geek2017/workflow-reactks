@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Build outputs and caches
+dist/
+build/
+.tmp/
+.temp/
+tmp/
+temp/
+.cache/
+.vite/
+.eslintcache
+.stylelintcache
+.turbo/
+.vitest/
+coverage/
+.nyc_output/
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Tooling
+.pnpm-store/
+.vercel/
+.netlify/
+.storybook-out/
+storybook-static/
+playwright-report/
+test-results/
+cypress/videos/
+cypress/screenshots/
+
+# Project history
+.history/
+
+# Misc
+*.local

@@ -3,7 +3,7 @@ import { HashRouter, Routes, Route, Navigate, Link } from 'react-router-dom';
 import Workflows from '@/pages/workflows/Workflows';
 import WorkflowEditor from '@/pages/workflows/WorkflowEditor';
 import WorkflowPreview from '@/pages/workflows/WorkflowPreview';
-import { Toaster } from '@/components/ui/sonner';
+import { Toaster } from '@/components/ui/toaster';
 
 const VariantLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
